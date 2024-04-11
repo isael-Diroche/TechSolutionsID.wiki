@@ -1,2 +1,2 @@
 This sidebar
-[Go to Home](home)
+[Go to Home](home-page)
